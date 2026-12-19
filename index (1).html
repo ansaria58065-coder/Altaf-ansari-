@@ -64,6 +64,6 @@ let page=0;
 function show(id){['intro','menu','reader'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id))}
 function startBook(){page=0;render();show('reader')}
 function render(){let p=pages[page];document.getElementById('art').textContent=p[0];document.getElementById('title').textContent=p[1];document.getElementById('copy').textContent=p[2];document.getElementById('count').textContent=`Page ${page+1} of ${pages.length}`;document.getElementById('prev').disabled=page===0;document.getElementById('next').textContent=page===pages.length-1?'FINISH':'NEXT PAGE →'}
-function move(d){if(page===pages.length-1&&d>0){show('menu');return}page=Math.max(0,Math.min(pages.length-1,page+d));render()}
+function move(d){if(page===pages.length-1&&d>0){show('menu');return}page=Math.max(0,Math.min(pages.length-1,page+d));render()} Altaf ansari 
 </script>
 </body></html>
